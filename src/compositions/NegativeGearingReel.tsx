@@ -14,7 +14,7 @@ export const NegativeGearingReel: React.FC = () => {
         <PointScene
           number={1}
           heading="What actually changed"
-          body="The rules only apply to new purchases after the policy start date. Existing investment properties are unaffected."
+          body="The rules only apply to new purchases from July 2026. Existing investment properties are unaffected."
         />
       </Sequence>
 
@@ -22,7 +22,7 @@ export const NegativeGearingReel: React.FC = () => {
         <PointScene
           number={2}
           heading="Who it affects"
-          body="New builds still qualify for negative gearing. The change targets established properties bought new from the cut-off date."
+          body="New builds still qualify for negative gearing. The change only targets established properties purchased from July 2026."
         />
       </Sequence>
 
