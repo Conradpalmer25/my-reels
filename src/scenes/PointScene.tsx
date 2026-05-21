@@ -19,7 +19,7 @@ export const PointScene: React.FC<PointSceneProps> = ({ number, heading, body })
   });
 
   const headingY = interpolate(
-    spring({ frame: frame - 15, fps, config: { damping: 18, stiffness: 120 }, durationInFrames: 20 }),
+    spring({ frame: Math.max(0, frame - 15), fps, config: { damping: 18, stiffness: 120 }, durationInFrames: 20 }),
     [0, 1],
     [40, 0]
   );

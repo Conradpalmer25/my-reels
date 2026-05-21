@@ -11,7 +11,7 @@ export const CTAScene: React.FC = () => {
   });
 
   const badgeY = interpolate(
-    spring({ frame: frame - 20, fps, config: { damping: 18, stiffness: 120 }, durationInFrames: 20 }),
+    spring({ frame: Math.max(0, frame - 20), fps, config: { damping: 18, stiffness: 120 }, durationInFrames: 20 }),
     [0, 1],
     [80, 0]
   );
@@ -71,6 +71,7 @@ export const CTAScene: React.FC = () => {
               color: "#ffffff",
               fontSize: 44,
               fontWeight: 700,
+              lineHeight: 1.2,
               margin: 0,
               fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif",
             }}
