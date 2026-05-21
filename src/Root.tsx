@@ -1,7 +1,7 @@
 import "./index.css";
 import { Composition } from "remotion";
 import { MyComposition } from "./Composition";
-import { HookScene } from "./scenes/HookScene";
+import { NegativeGearingReel } from "./compositions/NegativeGearingReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -15,9 +15,9 @@ export const RemotionRoot: React.FC = () => {
         height={720}
       />
       <Composition
-        id="HookPreview"
-        component={HookScene}
-        durationInFrames={150}
+        id="NegativeGearingReel"
+        component={NegativeGearingReel}
+        durationInFrames={900}
         fps={30}
         width={1080}
         height={1920}
